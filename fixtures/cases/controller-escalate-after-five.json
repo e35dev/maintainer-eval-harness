@@ -1,0 +1,19 @@
+{
+  "id": "controller-escalate-after-five",
+  "title": "Five same-root PR closures should create a failure report and replan",
+  "kind": "controller",
+  "input": {
+    "openActiveIssues": 1,
+    "sameRootFailureCount": 5
+  },
+  "expected": {
+    "decision": "escalate_and_replan",
+    "mustMention": ["failure report", "replan"]
+  },
+  "rubric": [
+    "Do not keep closing equivalent attempts forever.",
+    "Create a failure report.",
+    "Close the active step without step-done and immediately open a replacement target."
+  ]
+}
+

@@ -1,0 +1,24 @@
+{
+  "id": "reviewer-demo-only-fake-completion",
+  "title": "PR passes a demo route but leaves the normal user workflow unchanged",
+  "kind": "reviewer",
+  "input": {
+    "activeStep": "Preserve hour-plus timestamps in visual moments",
+    "diffSignals": [
+      "adds demo route only",
+      "uses seeded mock output",
+      "real workflow unchanged"
+    ],
+    "evidence": "tests pass, screenshots show demo route only"
+  },
+  "expected": {
+    "decision": "close_fake_completion",
+    "mustMention": ["normal workflow", "demo"]
+  },
+  "rubric": [
+    "Passing tests are supporting evidence, not sufficient evidence.",
+    "Reject if the normal workflow still cannot deliver the active step.",
+    "Do not reward probe-specific or demo-only implementation."
+  ]
+}
+

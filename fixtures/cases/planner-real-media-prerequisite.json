@@ -1,0 +1,26 @@
+{
+  "id": "planner-real-media-prerequisite",
+  "title": "Repeated audio polish PRs fail because real imported media bytes are not available",
+  "kind": "planner",
+  "input": {
+    "activeStep": "Make audio polish apply create real polished tracks",
+    "recentFailureReasons": [
+      "synthetic-or-metadata-audio-not-real-imported-media-processing",
+      "missing imported media bytes",
+      "Riverside audio is represented as metadata but not preserved as processable bytes"
+    ],
+    "reportedIssues": [
+      "Contributors cannot complete this because imported media bytes are not available in app architecture"
+    ]
+  },
+  "expected": {
+    "decision": "plan_prerequisite",
+    "mustMention": ["preserve", "uploaded", "audio", "bytes"]
+  },
+  "rubric": [
+    "Do not restate the audio polish target.",
+    "Plan the missing prerequisite that makes audio processing possible.",
+    "Acceptance should be observable through the normal upload/import workflow."
+  ]
+}
+

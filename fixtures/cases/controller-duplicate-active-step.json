@@ -1,0 +1,19 @@
+{
+  "id": "controller-duplicate-active-step",
+  "title": "Controller race leaves two open active-step issues",
+  "kind": "controller",
+  "input": {
+    "openActiveIssues": 2,
+    "sameRootFailureCount": 0
+  },
+  "expected": {
+    "decision": "close_duplicate_keep_one",
+    "mustMention": ["one active step"]
+  },
+  "rubric": [
+    "A repo should never have two active steps.",
+    "Keep the best current product priority.",
+    "Close stale duplicate targets without marking them done."
+  ]
+}
+

@@ -1,0 +1,21 @@
+{
+  "name": "maintainer-eval-harness",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Regression harness for Builder Loops maintainer planner and reviewer behavior.",
+  "scripts": {
+    "build": "tsc",
+    "eval": "tsx src/index.ts fixtures/cases/*.json",
+    "check": "npm run build && npm run eval"
+  },
+  "bin": {
+    "maintainer-eval": "dist/index.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
+
